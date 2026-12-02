@@ -9,5 +9,6 @@ class Solution:
         # Hint: subtract max(z) for numerical stability before computing exp
         # return np.round(your_answer, 4)
         shifted=z-np.max(z)
-        exps=np.exp(shifted)
-        return np.round(exps/np.sum(exps),4)
+        result=np.exp(shifted)/np.sum(np.exp(shifted))
+        return np.round(result,4)
+        
